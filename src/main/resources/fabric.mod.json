@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "chainsawdevils",
+  "version": "${version}",
+  "name": "Chainsaw Devils",
+  "description": "Makima, contratos com demônios e vários demônios de Chainsaw Man.",
+  "authors": ["Você"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.chainsawdevils.ChainsawDevils"],
+    "client": ["com.chainsawdevils.client.ChainsawDevilsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
